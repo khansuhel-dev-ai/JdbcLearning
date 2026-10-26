@@ -1,0 +1,14 @@
+# Build and output directories
+out/
+bin/
+*.class
+
+# IntelliJ IDEA user workspace
+.idea/workspace.xml
+.idea/shelf/
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/httpRequests/
+
+# macOS system files
+.DS_Store
