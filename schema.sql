@@ -13,3 +13,4 @@ CREATE TABLE products (
     quantity INT DEFAULT 0,
     sku VARCHAR(50) UNIQUE NOT NULL
 );
+
